@@ -3,7 +3,11 @@
   <groupId>com.bdd</groupId>
   <artifactId>CucuberProject</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  
+  <properties>
+ <maven.compiler.source>17</maven.compiler.source>
+ <maven.compiler.target>17</maven.compiler.target>
+ <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+ </properties>
 <dependencies>
 
 <dependency>
@@ -11,7 +15,7 @@
     <artifactId>selenium-java</artifactId>
     <version>4.54.0</version>
 </dependency>
-    <!-- Cucumber Java -->
+		<!-- Cucumber Java -->
     <dependency>
         <groupId>io.cucumber</groupId>
         <artifactId>cucumber-java</artifactId>
@@ -19,7 +23,7 @@
         <scope>test</scope>
     </dependency>
 
-    <!-- Cucumber JUnit -->
+		<!-- Cucumber JUnit -->
     <dependency>
         <groupId>io.cucumber</groupId>
         <artifactId>cucumber-junit</artifactId>
@@ -27,7 +31,7 @@
         <scope>test</scope>
     </dependency>
 
-    <!-- JUnit -->
+		<!-- JUnit -->
     <dependency>
         <groupId>junit</groupId>
         <artifactId>junit</artifactId>
